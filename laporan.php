@@ -121,7 +121,7 @@ while($d = mysqli_fetch_assoc($dokter)) {
 </table>
 
 
-<!-- Data Pasien -->
+
 <h3>Laporan Data Pasien</h3>
 
 <table>

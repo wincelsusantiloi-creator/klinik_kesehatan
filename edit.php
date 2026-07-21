@@ -32,11 +32,9 @@ if (isset($_POST['update'])) {
     ");
 
     if ($update) {
-        header("Location: tampil.php");
-        exit;
-    } else {
-        echo "Gagal update data: " . mysqli_error($conn);
-    }
+    header("Location: pasien.php");
+    exit;
+}
 }
 ?>
 
